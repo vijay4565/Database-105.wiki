@@ -18,7 +18,7 @@ Once we delete the record in parent table(Band)
 
 Once we delete the record in parent table(Band) automatically it removes the matching records from the child table(Emp2)
 
-https://github.com/vijay4565/Database-105/blob/main/wiki_images2/cascade3.PNG
+![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/cascade3.PNG)
 
-https://github.com/vijay4565/Database-105/blob/main/wiki_images2/Cascade4.PNG
+![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/Cascade4.PNG)
 
