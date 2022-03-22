@@ -1,4 +1,4 @@
-To drop a primary key we first create a table
+To drop a primary key we first create a table with primary key
 
 ![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/prm5.PNG)
 
