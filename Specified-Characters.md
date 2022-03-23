@@ -6,4 +6,15 @@ Then we insert values into it and write a query to get employee names who have c
 
 ![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/characters1.PNG)
 
+Then we get the following output
+
 ![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/characters2.PNG)
+
+if you want to get the values who doesn't have characters 'li' in there names we write the query as given below
+
+![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/characters3.PNG)
+
+Then we get the following output
+
+![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/characters4.PNG)
+
