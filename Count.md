@@ -6,7 +6,7 @@ Next we insert values into it as given below
 
 ![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/Count1.PNG)
 
-Then we execute a query to find all records in a table by excluding some records in specific city
+Then we execute a query to find count of all records in a table by excluding some records in specific city
 
 ![](https://github.com/vijay4565/Database-105/blob/main/wiki_images2/Count2.PNG)
 
