@@ -1,4 +1,4 @@
-Suppose there is some users data and for every users we wanna store FULL NAME of that user, EMAIL of that user, ADDRESS of that user. we wanna organize and split this data to adhere this concept of Normalization to avoid data redundancy and make working with data easier. For this we could split users data and organize data into different entities. where we have users table, address table and cities table
+Suppose there are some users data and for every users we wanna store FULL NAME of that user, EMAIL of that user, ADDRESS of that user. we wanna organize and split this data to adhere this concept of Normalization to avoid data redundancy and make working with data easier. For this we could split users data and organize data into different entities. where we have users table, address table and cities table
 
 In users data which contain info about FULL NAME of user ,EMAIL of user, ADDRESS of that user .This data we split it into different entities and we create users table , address table and cities table as given below
 
